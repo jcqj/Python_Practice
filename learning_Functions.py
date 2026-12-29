@@ -55,7 +55,7 @@ def hallar_factores(aa):
             print(f"{aa} / {i} = {aa/i}")
         i+=1 
 
-hallar_factores(12)
+# hallar_factores(12)
 
 # Se le pueden pasar colección de argumentos con *args o **Kargs.
 def fun1(*args):
@@ -63,3 +63,27 @@ def fun1(*args):
 
 def fun2(**Kargs):
     print(Kargs)
+
+# EJERCICIO COMPUESTO:
+'''
+    Crea una función log que acepte cualquier número de argumentos y los imprima por pantalla en una misma línea. La línea debe empezar con el prefijo ‘LOG: ’.
+'''
+
+def funLog(*args):
+    print(f'LOG {args}')
+funLog(1,2,3,4,5)
+
+'''
+    Modifica la función log para que usuario pueda especificar cualquier prefijo que desee.
+'''
+
+def funLog1(LOG,*args):
+    print(f'{LOG} {args}')
+funLog1("LOOG",1,2,3,4,5)
+
+'''
+    Modifica la función log para que el prefijo tenga el valor por defecto ‘LOG: ’.
+'''
+def funLog2(LOG="LOG",*args):
+    print(f'{LOG} {args}' )
+funLog2("LOOGG",1,2,3,4,5  )

@@ -70,20 +70,26 @@ def fun2(**Kargs):
 '''
 
 def funLog(*args):
-    print(f'LOG {args}')
+    # print(f'LOG {args}')
+    print("LOG: " , end="")
+    print(*args)
 funLog(1,2,3,4,5)
 
 '''
     Modifica la función log para que usuario pueda especificar cualquier prefijo que desee.
 '''
 
-def funLog1(LOG,*args):
-    print(f'{LOG} {args}')
-funLog1("LOOG",1,2,3,4,5)
+def funLog1(*args, prefix):
+    # print(f'{LOG} {args}')
+    print(prefix, end="")
+    print(*args)
+funLog1(11,2,3,4,5, prefix="LOOG: ")
 
 '''
     Modifica la función log para que el prefijo tenga el valor por defecto ‘LOG: ’.
 '''
-def funLog2(LOG="LOG",*args):
-    print(f'{LOG} {args}' )
-funLog2("LOOGG",1,2,3,4,5  )
+def funLog2(*args, prefix = "LOG: "):
+    # print(f'{LOG} {args}')
+    print(prefix, end="")
+    print(*args)
+funLog2(11,2,3,4,5)

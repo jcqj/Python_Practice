@@ -36,3 +36,10 @@ if ( aa < 10):
     print(f'aa vale {aa}')
 else:
     print(f'aa fuera de rango')
+
+# OPERADOR TERNARIO
+aa = 10
+bb = 3
+#X = true_Value if condition else else_Value
+cc = (20 if aa > bb else 30)
+print(cc)
